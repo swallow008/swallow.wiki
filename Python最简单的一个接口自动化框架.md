@@ -200,10 +200,7 @@ sys.setdefaultencoding(<span class="hljs-string">'utf-8'</span>)
             theResult = <span class="hljs-string">'Pass'</span>
         <span class="hljs-keyword">else</span>:
             theResult = <span class="hljs-string">'False'</span>
-      ed.writeCaseResult(response,theResult,respTime,fileName,caseId)</code></pre>            </div>
-						<link href="https://csdnimg.cn/release/phoenix/mdeditor/markdown_views-7b4cdcb592.css" rel="stylesheet">
-                </div>
-	</article>
+      ed.writeCaseResult(response,theResult,respTime,fileName,caseId)</code></pre>            
 </div>
   <div class="hide-article-box hide-article-pos text-center">
     <div class="border"></div>
