@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<h1>Python最简单的一个接口自动化框架</h1>
+
 
   <p>读取一个Excel中的一条数据用例，请求接口，然后返回结果并反填到excel中。过程中会生成请求回来的文本，当然还会生成一个xml文件。具体的excel文件如下：</p>
 </blockquote>
